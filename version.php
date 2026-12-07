@@ -25,8 +25,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_completionsuspend';
-$plugin->version = 2026082902;
+$plugin->version = 2026120700;
 $plugin->requires = 2024042200;        // Moodle 4.4.
-$plugin->supported = [404, 502];       // Moodle 4.4 to 5.2.
+$plugin->supported = [404, 503]; // Moodle 4.4 to 5.3.
 $plugin->maturity = MATURITY_STABLE;
-$plugin->release = '1.0.5';
+$plugin->release = '1.0.6';
